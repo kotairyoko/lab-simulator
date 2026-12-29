@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="84" viewBox="0 0 204 84">
+  <defs>
+    <linearGradient id="china">
+      <stop stop-color="#d3b89a"/><stop offset=".26" stop-color="#fffdf4"/>
+      <stop offset=".72" stop-color="#fff5da"/><stop offset="1" stop-color="#b08f70"/>
+    </linearGradient>
+    <linearGradient id="tea" x2="0" y2="1">
+      <stop stop-color="#904022"/><stop offset=".95" stop-color="#fdb658"/>
+    </linearGradient>
+    <g id="glass" stroke="#935c3f" stroke-width="1.5">
+      <ellipse cx="-4" rx="25" ry="7" fill="#603310" opacity=".4" stroke="none"/>
+      <path d="M-17 -37 Q0 -44 17 -37 L13 -1 Q0 6 -13 -1Z" fill="#fff8e7" fill-opacity=".65"/>
+      <path d="M-14 -29 L-11 -3 Q0 1 11 -3 L14 -29Z" fill="url(#tea)" stroke="none"/>
+      <ellipse cy="-28" rx="14" ry="4" fill="#ffc677"/>
+      <ellipse cy="-37" rx="17" ry="4.5" fill="#fffcdf" fill-opacity=".3" stroke="#fff4e3" stroke-width="2"/>
+      <path d="M-10 -33 L-8 -10 M-5 -29 l9 3" fill="none" stroke="#fffdfa" stroke-width="4" opacity=".8"/>
+    </g>
+    <g id="plate" stroke-linejoin="round">
+      <ellipse cx="-4" cy="3" rx="84" ry="17" fill="#69290e" opacity=".42"/>
+      <path d="M-77 -10 Q-64 15 0 15 T77 -10Z" stroke="#875646" stroke-width="2" fill="url(#china)"/>
+      <ellipse cy="-10" rx="77" ry="19" fill="#fffdf3" stroke="#a27658" stroke-width="1.7"/>
+      <ellipse cy="-9" rx="64" ry="14" fill="#cbc3ad" stroke="#547c88" stroke-width="2"/>
+      <ellipse cy="-8" rx="59" ry="12" fill="#a2401f"/>
+      <path d="M-57 -10 Q-49 -21 -45 -17 Q-36 -37 -27 -30 Q-22 -37 -15 -30 Q-4 -34 4 -24 Q12 -22 16 -9 Q-12 4 -57 -10Z" fill="#fff5da" stroke="#d8bba2" stroke-width="2"/>
+      <path d="M0 -9 Q-2 -21 13 -22 L32 -25 Q50 -22 51 -13 C45 -3 28 1 0 -9Z" fill="#df7c24" stroke="#773117" stroke-width="2"/>
+      <path d="M5 -19 L15 -8 M17 -22 L28 -7 M31 -23 L41 -10" stroke="#ffcc5e" stroke-width="4"/>
+      <path d="M33 -23 Q35 -34 42 -30 Q52 -40 55 -29 Q66 -28 60 -17 L46 -16Z" stroke="#4f7a3d" fill="#9bbd48" stroke-width="2"/>
+      <circle cx="56" cy="-15" r="6" fill="#e84b28"/><circle cx="57" cy="-17" r="2" fill="#ffb187"/>
+      <path d="M-32 -24 l4 1 m3 -4 l4 1 m-6 5 l4 1" stroke="#679054" stroke-width="2.5"/>
+    </g>
+    <g id="spoon" transform="rotate(-6)">
+      <path d="M-45 0 L42 0" stroke="#785543" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-45 -1 L42 -1" stroke="#e4e8e0" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="42" cy="-1" rx="14" ry="5" fill="#dad8ce" stroke="#756257" stroke-width="1.5"/>
+      <path d="M35 -1 h13" stroke="#fff" stroke-width="2"/>
+    </g>
+  </defs>
+  <use href="#plate" transform="translate(81 53)"/>
+  <use href="#glass" transform="translate(180 43) scale(.92)"/>
+  <use href="#spoon" transform="translate(92 76) scale(.86)"/>
+</svg>
