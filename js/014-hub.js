@@ -182,7 +182,12 @@ globalThis.Hub = (() => {
       '<div class="mx-start chapter-start'+(gallery?' with-memories':'')+'">'+
       '<button class="title-tool perk-link" data-do="perks"><svg viewBox="0 0 24 24" aria-hidden="true" width="19" height="19" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none"><path d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9c-3-9-11-5-6-1 1 .8 3 1 6 1s5-.2 6-1c5-4-3-8-6 1z"/></svg>特典開放</button>'+
       '<button class="title-tool alumni-link" data-do="alumni-open"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 3h18v18H3zM2 8h3m-3 8h3m3 1c0-5 10-5 10 0"/><circle cx="13" cy="9" r="3"/></svg>歴代メンバー'+(members==null?'':'<small>'+members+'/10</small>')+'</button>'+
-      (gallery?'<button class="title-tool memory-link" data-do="memory-open">'+api.icon('book')+'研究室の思い出</button>':'')+'</div>'+'<div class="slot-tools">'+api.readingControl()+api.btn('backups','セーブの引っ越し','backup-open')+'</div>');
+      (gallery?'<button class="title-tool memory-link" data-do="memory-open">'+api.icon('book')+'研究室の思い出</button>':'')+
+      '<a class="defense-link" href="./Bakusoku_Hakase_60s.html">'+
+        '<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M10 2h4m-2 0v3m6 2 1.6-1.6"/><circle cx="12" cy="13.5" r="8.5"/><path stroke="none" fill="currentColor" d="m13.8 7.2-6 7.3h3.6l-1 5.3 6-7.4h-3.7z"/></svg>'+
+        '<span><strong>爆速！博士号</strong> <span>60秒ディフェンス編</span></span>'+
+        '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5"/></svg>'+
+      '</a>'+'</div>'+'<div class="slot-tools">'+api.readingControl()+api.btn('backups','セーブの引っ越し','backup-open')+'</div>');
   }
 
   function crowd(s,api) {

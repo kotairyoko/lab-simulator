@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="ja">
 <head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KDWP278T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#162635"><meta name="description" content="固体量子研の4回生になって、仲間と院試に挑み、卒研から博士論文の公聴会までを体験します。週ごとに選んで進める研究生活シミュレーション。">
   <title>固体量子研へようこそ！｜Ver.197</title>
@@ -3325,6 +3332,22 @@ body .mast-tools button{border-radius:10px 4px;background-color:#1b324c;border-c
 #th-output:focus-visible{outline:3px solid #cb8617;outline-offset:1px}
 #th-plan #th-aim-note{display:block;font-size:.875rem;color:#385365}
 
+
+.hub-cover .chapter-start .defense-link{
+ grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:.55em;
+ min-height:46px;padding:.4em .65em;border-radius:9px 3px;border:1px solid #94c6f2;
+ background:linear-gradient(110deg,#193657 0%,#204a70 78%,#24547c 78%,#24547c 81%,#204a70 81%);
+ color:#f6fbff;text-decoration:none;font-size:clamp(.81rem,3.8vw,.95rem);line-height:1.4;
+ text-align:center;font-weight:700
+}
+.defense-link>svg{flex:none;color:#c2ecff}
+.defense-link>svg:first-child{color:#ffe693}
+.defense-link strong,.defense-link span span{display:inline-block}
+.defense-link strong{font-size:1.06em;font-weight:850}
+.defense-link span span{font-size:.9em;color:#d2f4ff;margin-inline:.2em}
+.hub-cover .chapter-start .defense-link:is(:hover,:focus-visible){background:#275a83;border-color:#bdedff}
+.hub-cover .chapter-start .defense-link:active{background:#163453}
+@media(max-width:374px){.hub-cover .chapter-start .defense-link{gap:.24em;padding-inline:.24em}}
 </style>
 </head>
 <body><header class="mast"><div class="brand"><span class="brandmark" aria-hidden="true">Q</span><span>固体量子研へようこそ！</span></div><div class="mast-tools"><span class="edition" hidden></span><button type="button" id="awards-open" aria-label="実績" aria-haspopup="dialog" aria-controls="awards-dialog">実績</button><button type="button" id="open-sound" title="サウンド設定" aria-label="サウンド設定" aria-controls="sound-dialog" aria-haspopup="dialog">
@@ -3382,7 +3405,7 @@ body .mast-tools button{border-radius:10px 4px;background-color:#1b324c;border-c
 <script src="js/011-seasonal-events.js"></script>
 <script src="js/012-undergrad-events.js"></script>
 <script src="js/013-common-views.js"></script>
-<script src="js/014-hub.js"></script>
+<script src="js/014-hub.js?defense=1"></script>
 <script src="js/015-turn-scenes.js"></script>
 <script src="js/016-measurement-monitor.js"></script>
 <script src="js/017-dialogue-skip.js"></script>
